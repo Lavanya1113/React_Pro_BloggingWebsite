@@ -1,0 +1,11 @@
+.cards-style{
+    display: flex;
+   
+}
+.card img {
+  width: 100%;
+  height: 200px;        /* fixed height */
+  object-fit: cover;    /* crops image to fit */
+  border-top-left-radius: 0.5rem; /* optional: keep card rounded corners */
+  border-top-right-radius: 0.5rem;
+}
